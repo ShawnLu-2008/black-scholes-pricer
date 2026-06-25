@@ -1,0 +1,4 @@
+numpy>=1.21
+# torch is optional — needed only for the autograd Greeks, batched implied vol,
+# and GPU pricing. The NumPy backend works without it.
+torch>=2.0
